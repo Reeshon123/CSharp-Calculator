@@ -1,2 +1,2 @@
 # CSharp-Project
-A simple calculator created using C#.
+A collection of C# projects created to practice programming concepts and develop problem-solving skills.
